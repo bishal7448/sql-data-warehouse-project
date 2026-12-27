@@ -1,12 +1,12 @@
 # 🏢 Modern Data Warehouse & ETL Project (SQL Server)
 
-[![SQL Server](https://img.shields.io/badge/Database-SQL%20Server-CC292B?style=flat&logo=microsoftsqlserver&logoColor=white)](https://www.microsoft.com/sql-server)
-[![T-SQL](https://img.shields.io/badge/Language-T--SQL-blue?style=flat)](https://docs.microsoft.com/sql/t-sql)
-[![Architecture](https://img.shields.io/badge/Architecture-Medallion%20(Bronze%2FSilver%2FGold)-orange?style=flat)]()
-[![Model](https://img.shields.io/badge/Data%20Model-Star%20Schema-success?style=flat)]()
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![SQL Server](.github/badges/database-sql-server.svg)](https://www.microsoft.com/sql-server)
+[![T-SQL](.github/badges/language-t-sql.svg)](https://docs.microsoft.com/sql/t-sql)
+![Architecture](.github/badges/architecture-medallion-bronze-silver-gold.svg)
+![Model](.github/badges/data-model-star-schema.svg)
+[![License: MIT](.github/badges/license-mit.svg)](LICENSE)
 
-**Website:** [bishal7448.github.io/sql-data-warehouse-project/](https://bishal7448.github.io/sql-data-warehouse-project/)
+**Website:** [bishal7448.github.io/sql-data-warehouse-project](https://bishal7448.github.io/sql-data-warehouse-project)
 
 An end-to-end modern data warehouse and ETL pipeline built with **Microsoft SQL Server** following the **Medallion Architecture (Bronze ➔ Silver ➔ Gold)**. This project transforms raw, unorganized extracts from disparate ERP and CRM source systems into validated, modeled, business-ready dimensions and facts structured in a **Star Schema** optimized for Business Intelligence (BI) and reporting.
 

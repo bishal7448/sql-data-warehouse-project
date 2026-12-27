@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SQL Data Warehouse</title><meta name="description" content="A SQL Server data warehouse that turns raw CRM and ERP exports into a clean star schema through bronze, silver and gold layers.">
+<meta property="og:title" content="SQL Data Warehouse"><meta property="og:description" content="A SQL Server data warehouse that turns raw CRM and ERP exports into a clean star schema through bronze, silver and gold layers."><meta property="og:type" content="website"><meta property="og:url" content="https://bishal7448.github.io/sql-data-warehouse-project/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%234a2a12'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23f2b705'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700;800&display=swap">
+<style>:root{--a:#4a2a12;--ai:#fff;--b:#f2b705;--bi:#2a1808;--ink:#2a1a0e;--tint:#f6f1ea;--f:"Archivo"}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.6 var(--f),system-ui,sans-serif;overflow-x:clip}
+.w{max-width:1160px;margin:0 auto;padding:0 22px}
+.hero{background:var(--a);color:var(--ai);padding:26px 0 60px}
+nav{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;font-weight:600}
+nav a{color:inherit;padding:10px 0}nav div{display:flex;gap:22px}
+.top{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px;align-items:center;margin-top:36px}
+h1{font-size:clamp(36px,5vw,54px);line-height:1.05;margin:0 0 18px;font-weight:800;text-wrap:balance}
+.top>div:first-child>p{font-size:19px;max-width:34em;margin:0 0 26px}
+.btn{display:inline-block;background:var(--b);color:var(--bi);border:0;border-radius:8px;padding:12px 20px;min-height:46px;font:700 16px var(--f),sans-serif;text-decoration:none;cursor:pointer}
+.btn.o{background:none;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+.fig{background:#fff;color:var(--ink);border-radius:14px;padding:22px}
+section{padding:64px 0}section.t{background:var(--tint)}
+h2{font-size:clamp(28px,3.4vw,38px);line-height:1.1;margin:0 0 26px;font-weight:800;text-wrap:balance}
+h3{font-size:19px;margin:0 0 6px;line-height:1.25}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr));gap:30px 36px}.g p{margin:0}
+ol.g{list-style:none;padding:0;margin:0;counter-reset:s}ol.g li{border-top:4px solid var(--a);padding-top:14px}
+table{border-collapse:collapse;width:100%;font-size:16px}th,td{text-align:left;padding:11px 14px 11px 0;border-bottom:1px solid #0002;vertical-align:top}
+.scroll{overflow-x:auto}
+pre{background:var(--ink);color:#fff;border-radius:10px;padding:18px 20px;overflow-x:auto;font:15px/1.7 ui-monospace,Consolas,monospace;margin:0}
+code{font-family:ui-monospace,Consolas,monospace;font-size:.92em;overflow-wrap:anywhere}
+label{font-weight:600;display:block;font-size:15px}input,textarea,select{font:16px var(--f),sans-serif;width:100%;padding:10px 12px;border:1.5px solid #0004;border-radius:8px;background:#fff;color:inherit}input[type=range]{padding:0;height:32px;accent-color:var(--a)}
+:focus-visible{outline:3px solid var(--b);outline-offset:2px}
+.note{font-size:15px;opacity:.8;margin:14px 0 0}
+footer{background:var(--ink);color:#fff;padding:36px 0}footer a{color:#fff}footer .w{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media(max-width:860px){.top{grid-template-columns:minmax(0,1fr);gap:32px;margin-top:22px}section{padding:46px 0}.fig{padding:16px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:16px}.tabs button{min-height:52px;border:0;border-radius:8px;font:800 17px var(--f),sans-serif;cursor:pointer;color:#2a1808;opacity:.5}.tabs button[aria-selected=true]{opacity:1;box-shadow:0 0 0 3px #2a1808}.tabs button:nth-child(1){background:#d99a63}.tabs button:nth-child(2){background:#c3c9d0}.tabs button:nth-child(3){background:#f2c230}
+#rec h3{margin:14px 0 4px;font-size:16px}#rec dl{display:grid;grid-template-columns:minmax(0,10em) minmax(0,1fr);margin:0;font-size:16px}#rec dt,#rec dd{padding:7px 0;margin:0;border-bottom:1px solid #0001}#rec dt{color:#6b5a4a}#rec dd{font-family:ui-monospace,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere}#rec mark{background:#ffd9b8}#rec{min-height:372px}
+.fix{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:32px 36px}.fix b{display:block;font-size:clamp(40px,5vw,60px);line-height:1;font-weight:800;color:#8a4b17;margin-bottom:8px}</style></head><body>
+<header class="hero"><div class="w"><nav><span>SQL Data Warehouse</span><div><a href="https://github.com/bishal7448/sql-data-warehouse-project">GitHub</a></div></nav>
+<div class="top"><div><h1>Raw exports in, a clean star schema out</h1><p>A SQL Server warehouse that takes six messy CSV files from two business systems and refines them through bronze, silver and gold layers.</p><a class="btn" href="https://github.com/bishal7448/sql-data-warehouse-project">View the code</a></div><div class="fig"><div class="tabs" role="tablist"><button role="tab" data-l="0">Bronze</button><button role="tab" data-l="1">Silver</button><button role="tab" data-l="2">Gold</button></div><div id="rec"></div><p class="note">One real customer from the dataset, followed through all three layers.</p></div></div></div></header>
+<main><section class="t"><div class="w"><h2>What the silver layer had to fix</h2><div class="fix"><div><b>11,042</b><span>customer IDs with a stray NAS prefix that blocked the join to CRM</span></div><div><b>4,994</b><span>country values that were codes, blanks or padded text</span></div><div><b>39</b><span>names with extra spaces around them</span></div><div><b>23</b><span>sales amounts that were missing or did not equal quantity times price</span></div><div><b>19</b><span>order dates that were not real dates</span></div><div><b>10</b><span>duplicate or ID-less customer rows removed</span></div></div><p class="note">Counted from the CSV files in this repository by applying the same rules as <code>proc_load_silver.sql</code>.</p></div></section><section class=""><div class="w"><h2>Three layers, one direction</h2><ol class="g"><li><h3>Bronze: land it</h3><p><code>BULK INSERT</code> loads all six files unchanged, including 60,398 sales lines and 18,494 customer rows.</p></li><li><h3>Silver: clean it</h3><p>A stored procedure trims, standardises, removes duplicates and recalculates values that do not add up.</p></li><li><h3>Gold: model it</h3><p>Views expose a star schema: 18,484 customers, 295 current products and 60,398 sales lines, with no orphan keys.</p></li></ol></div></section><section class=""><div class="w"><h2>Run the pipeline</h2><p>In SQL Server Management Studio, update the CSV paths in the bronze load procedure, then run the scripts in this order.</p><pre>scripts/init_database.sql
+scripts/bronze/ddl_bronze.sql
+scripts/bronze/proc_load_bronze.sql   then  EXEC bronze.load_bronze;
+scripts/silver/ddl_silver.sql
+scripts/silver/proc_load_silver.sql   then  EXEC silver.load_silver;
+scripts/gold/ddl_gold.sql
+tests/quality_checks_silver.sql
+tests/quality_checks_gold.sql</pre><p class="note"><b>Careful:</b> <code>init_database.sql</code> drops an existing <code>DataWarehouse</code> database before creating it again. The analysis on top of this warehouse lives in <a href="https://bishal7448.github.io/sql-data-analytics-project/">SQL Data Analytics</a>.</p></div></section></main>
+<footer><div class="w"><span>Built by <a href="https://github.com/bishal7448">Bishal Saha</a></span><a href="https://github.com/bishal7448/sql-data-warehouse-project">github.com/bishal7448/sql-data-warehouse-project</a></div></footer>
+<script>{const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const R=[[['crm_cust_info',[['cst_key','AW00011000'],['cst_firstname','" Jon"',1],['cst_lastname','"Yang "',1],['cst_marital_status','M',1],['cst_gndr','M',1]]],['erp_cust_az12',[['cid','NASAW00011000',1],['bdate','1971-10-06']]],['erp_loc_a101',[['cid','AW-00011000',1],['cntry','Australia']]]],
+[['crm_cust_info',[['cst_key','AW00011000'],['cst_firstname','"Jon"'],['cst_lastname','"Yang"'],['cst_marital_status','Married'],['cst_gndr','Male']]],['erp_cust_az12',[['cid','AW00011000'],['bdate','1971-10-06']]],['erp_loc_a101',[['cid','AW00011000'],['cntry','Australia']]]],
+[['dim_customers',[['customer_key','1'],['customer_number','AW00011000'],['firstname','Jon'],['lastname','Yang'],['country','Australia'],['birthdate','1971-10-06'],['gender','Male'],['marital_status','Married']]]]];
+const show=i=>{$$('.tabs button').forEach((b,j)=>b.setAttribute('aria-selected',i===j));$('#rec').innerHTML=R[i].map(([t,f])=>`<h3>${['bronze','silver','gold'][i]}.${t}</h3><dl>${f.map(([a,v,m])=>`<dt>${a}</dt><dd>${m?`<mark>${esc(v)}</mark>`:esc(v)}</dd>`).join('')}</dl>`).join('')};
+$$('.tabs button').forEach((b,i)=>b.addEventListener('click',()=>show(i)));show(0);
+}</script></body></html>

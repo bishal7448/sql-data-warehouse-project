@@ -6,6 +6,8 @@
 [![Model](https://img.shields.io/badge/Data%20Model-Star%20Schema-success?style=flat)]()
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
+**Website:** [bishal7448.github.io/sql-data-warehouse-project/](https://bishal7448.github.io/sql-data-warehouse-project/)
+
 An end-to-end modern data warehouse and ETL pipeline built with **Microsoft SQL Server** following the **Medallion Architecture (Bronze ➔ Silver ➔ Gold)**. This project transforms raw, unorganized extracts from disparate ERP and CRM source systems into validated, modeled, business-ready dimensions and facts structured in a **Star Schema** optimized for Business Intelligence (BI) and reporting.
 
 ---
@@ -123,6 +125,8 @@ sql-data-warehouse-project/
 ## 🚀 Execution Order & Pipeline Setup
 
 Follow these steps in **SQL Server Management Studio (SSMS)** to deploy and run the entire warehouse from scratch:
+
+> **Before you start:** `proc_load_bronze.sql` contains file paths from the author's computer. Change each `BULK INSERT` path to the `datasets/` folder on your machine. `init_database.sql` drops an existing `DataWarehouse` database, so back it up if you have one.
 
 ### 1️⃣ Initialize Database & Schemas
 Execute `scripts/init_database.sql` to drop (if exists), recreate the `DataWarehouse` database, and initialize the `bronze`, `silver`, and `gold` schemas.
